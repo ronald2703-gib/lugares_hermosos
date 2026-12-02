@@ -204,7 +204,9 @@ Más que una plataforma de consulta, busca ser una pequeña ventana para descubr
 **Proyecto:** Lugares Hermosos  
 **Versión:** 1.0.0  
 **Estado:** Desplegado y funcional 🚀
-
+Autor:Ronald Fernando Luna Vidarte😁
+ficha:3494620
+Análisis y desarrollo de software
 Desarrollado con dedicación, aprendizaje y muchas ganas de crear algo bonito y útil.
 
 *Cada lugar tiene una historia por descubrir. 🌎✨*
