@@ -2,6 +2,9 @@
 # 🌎 Lugares Hermosos
 
 ### ✨ Descubre, explora y enamórate de nuevos destinos.
+ingresar admin: admin@lugareshermosos.com
+contraseña: ronald123
+seleciona rol:administrador
 
 **Lugares Hermosos** es una aplicación web creada para descubrir lugares turísticos, explorar destinos y guardar los favoritos. Cuenta con una experiencia para clientes y un panel administrativo que permite gestionar la información de los destinos y los usuarios.
 
